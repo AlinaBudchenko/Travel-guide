@@ -1,0 +1,16 @@
+.banner { 
+	background-image: url(../../images/background.jpg) ; 
+	color: white; padding: 150px, 0px;
+	background-size: cover;
+	background-position: center;
+}
+
+.banner h1 { 
+	font-size:60px;
+	margin-top: 30px; 
+	margin-bottom: 60px;
+}
+h2 { font-size:30px;
+opacity: 0.8; 
+margin-top: 30px;
+margin-bottom: 20px; }
